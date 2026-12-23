@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>12 страв алгебри до Святвечора</title>
+<meta name="claude:search" content="Різдвяна інтерактивна гра для підготовки до НМТ з математики: на святковому столі 12 страв, кожна відкриває завдання з алгебри. За правильні відповіді запалюються свічки, а в кінці гравець отримує бали та жартівливе передбачення. Схоже на квіз або адвент-календар.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Rubik:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--wine:#0c01ff;--wine2:#0700a8;--linen:light-dark(#f3f5ff,#eef1ff);--ink:#0b0f2e;--red:#0c01ff;--ice:#9fe1ff;--gold:#f3c14b;--snow:#fff;--ok:#2e7d4f;--bad:#c8102e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--wine);color:var(--snow);font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Rubik,sans-serif;line-height:1.08;margin:0}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--ice);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.emb{height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='18'%3E%3Cpath d='M0 9 9 0l9 9-9 9z' fill='%2300b7ff'/%3E%3Cpath d='M18 9l9-9 9 9-9 9z' fill='%230700a8'/%3E%3Cpath d='M9 6l3 3-3 3-3-3z' fill='%23fff'/%3E%3C/svg%3E") repeat-x;background-size:36px 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+#snow i{position:absolute;top:-10px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.7;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(30px,110vh)}}
+header{position:relative;z-index:1;padding:28px 0 18px;text-align:center}
+header h1{font-size:clamp(28px,6vw,50px);font-weight:800}
+header p{max-width:640px;margin:12px auto 0;color:#dfe3ff}
+.candles{display:flex;justify-content:center;gap:6px;margin:18px auto 4px;flex-wrap:wrap}
+.cd{width:14px;height:40px;border-radius:3px 3px 2px 2px;background:#efe6d6;position:relative;opacity:.35;transition:opacity .4s}
+.cd::before{content:"";position:absolute;left:50%;top:-14px;width:10px;height:14px;margin-left:-5px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 70%,#fff 0 20%,var(--gold) 45%,#e5671b 80%);opacity:0;transition:opacity .4s}
+.cd.on{opacity:1}.cd.on::before{opacity:1;animation:flick 1.4s ease-in-out infinite alternate}
+@keyframes flick{to{transform:scale(.85,1.1) rotate(3deg)}}
+.score{font-family:Unbounded,sans-serif;font-size:15px;color:var(--ice);margin-top:8px}
+.logo{display:inline-flex;background:#fff;border-radius:999px;padding:10px 20px;margin-bottom:18px;box-shadow:0 6px 18px #0003}.logo img{height:26px;width:auto;display:block}
+</style>
+<div id="snow"></div>
+<header>
+  <div class="wrap">
+    <div class="logo"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTM5IiBoZWlnaHQ9IjMwIiB2aWV3Qm94PSIwIDAgMTM5IDMwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8ZyBjbGlwLXBhdGg9InVybCgjY2xpcDBfMzE2XzE2MTQ4KSI+CjxtYXNrIGlkPSJtYXNrMF8zMTZfMTYxNDgiIHN0eWxlPSJtYXNrLXR5cGU6bHVtaW5hbmNlIiBtYXNrVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4PSIwIiB5PSIwIiB3aWR0aD0iMTM5IiBoZWlnaHQ9IjMwIj4KPHBhdGggZD0iTTEzOSAwSDBWMzBIMTM5VjBaIiBmaWxsPSJ3aGl0ZSIvPgo8L21hc2s+CjxnIG1hc2s9InVybCgjbWFzazBfMzE2XzE2MTQ4KSI+CjxwYXRoIGQ9Ik0xNy41MyAyOS41NTgySDBMOC44NTMzMSAxMy43NTk4SDBWOC4zNjgxNkgxNy41M0w4LjY3NjY0IDI0LjE2NjVIMTcuNTNWMjkuNTU4MloiIGZpbGw9IiMwQjEwMjAiLz4KPHBhdGggZD0iTTI1Ljg3MjggMjkuNTU4SDIwLjUxMzdWOC4zMjgzN0gyMS44MDkzTDIzLjU3NTkgMTAuMzg5OUMyNC40Mzk3IDkuNTk3IDI1LjQxNDkgOC45ODkxMSAyNi41MDA5IDguNTY2MjNDMjcuNjAwMyA4LjEzMDE1IDI4Ljc0NTQgNy45MTIxMSAyOS45MzY0IDcuOTEyMTFDMzEuMjE4OCA3LjkxMjExIDMyLjQyOTQgOC4xNjMyIDMzLjU2NzkgOC42NjUzNUMzNC43MDY2IDkuMTU0MyAzNS43MDExIDkuODM0ODYgMzYuNTUxOCAxMC43MDdDMzcuNDAyNCAxMS41NjYgMzguMDY5NyAxMi41NzY5IDM4LjU1NDEgMTMuNzM5OUMzOS4wNTE0IDE0Ljg4OTUgMzkuMyAxNi4xMTg1IDM5LjMgMTcuNDI2OFYyOS41NThIMzMuOTQwOVYxNy40MjY4QzMzLjk0MDkgMTYuODcxOCAzMy44MzYzIDE2LjM0OTggMzMuNjI2OCAxNS44NjA5QzMzLjQxNzUgMTUuMzU4NiAzMy4xMjk1IDE0LjkyMjYgMzIuNzYzMSAxNC41NTI1QzMyLjM5NjcgMTQuMTgyNSAzMS45NzEzIDEzLjg5MTggMzEuNDg3IDEzLjY4MDRDMzEuMDAyOSAxMy40Njg5IDMwLjQ4NiAxMy4zNjMzIDI5LjkzNjQgMTMuMzYzM0MyOS4zNzM1IDEzLjM2MzMgMjguODQzNSAxMy40Njg5IDI4LjM0NjEgMTMuNjgwNEMyNy44NDkgMTMuODkxOCAyNy40MTcxIDE0LjE4MjUgMjcuMDUwNiAxNC41NTI1QzI2LjY4NDEgMTQuOTIyNiAyNi4zOTYzIDE1LjM1ODYgMjYuMTg2OCAxNS44NjA5QzI1Ljk3NzUgMTYuMzQ5OCAyNS44NzI4IDE2Ljg3MTggMjUuODcyOCAxNy40MjY4VjI5LjU1OFoiIGZpbGw9IiMwQjEwMjAiLz4KPHBhdGggZD0iTTY5LjAwMTYgMjkuNTE0MUg2My42NDU1VjBINjkuMDAxNlY5LjMyNTQ2QzY5LjY0MjcgOC44MzkxNCA3MC4zMDMxIDguNDk3NDEgNzAuOTgzMyA4LjMwMDI2QzcxLjY2MzQgOC4wODk5NSA3Mi4zNTY3IDcuOTg0OCA3My4wNjI5IDcuOTg0OEM3NC4zNTc5IDcuOTg0OCA3NS41NzQzIDguMjM0NTQgNzYuNzEyMyA4LjczMzk5Qzc3Ljg1MDMgOS4yMjAzMSA3OC44Mzc3IDkuODk3MjEgNzkuNjc1IDEwLjc2NDdDODAuNTI1MSAxMS42MTkgODEuMTkyMSAxMi42MjQ1IDgxLjY3NjIgMTMuNzgxMUM4Mi4xNzMyIDE0LjkyNDYgODIuNDIxOCAxNi4xNDcxIDgyLjQyMTggMTcuNDQ4M1YyOS41MTQxSDc3LjAyNjJWMTcuNDQ4M0g3Ny4wNjU1Qzc3LjA2NTUgMTYuODk2MyA3Ni45NjA4IDE2LjM3NzEgNzYuNzUxNSAxNS44OTA3Qzc2LjU0MjMgMTUuMzkxMiA3Ni4yNTQ2IDE0Ljk1NzYgNzUuODg4MyAxNC41ODk1Qzc1LjUyMiAxNC4yMjE1IDc1LjA5NyAxMy45MzI0IDc0LjYxMyAxMy43MjJDNzQuMTI5IDEzLjUxMTggNzMuNjEyMyAxMy40MDY2IDczLjA2MjkgMTMuNDA2NkM3Mi41MDA2IDEzLjQwNjYgNzEuOTcwOSAxMy41MTE4IDcxLjQ3MzggMTMuNzIyQzcwLjk3NjcgMTMuOTMyNCA3MC41NDUyIDE0LjIyMTUgNzAuMTc4OSAxNC41ODk1QzY5LjgxMjYgMTQuOTU3NiA2OS41MjQ4IDE1LjM5MTIgNjkuMzE1NiAxNS44OTA3QzY5LjEwNjMgMTYuMzc3MSA2OS4wMDE2IDE2Ljg5NjMgNjkuMDAxNiAxNy40NDgzVjI5LjUxNDFaIiBmaWxsPSIjMEIxMDIwIi8+CjxwYXRoIGQ9Ik0xMDEuNTMxIDI3LjA0OTVDMTAxLjA5OSAyNy40NDM3IDEwMC42MzUgMjcuODE4MiAxMDAuMTM4IDI4LjE3MzFDOTkuNjUzOSAyOC41MTUgOTkuMTQzOCAyOC44MTcyIDk4LjYwNzYgMjkuMDgwMUM5OC4wNzEyIDI5LjMyOTkgOTcuNTE1MiAyOS41MjcgOTYuOTM5OCAyOS42NzE2Qzk2LjM3NzQgMjkuODI5MiA5NS44MDE4IDI5LjkwODEgOTUuMjEzMyAyOS45MDgxQzkzLjkxODQgMjkuOTA4MSA5Mi43MDE5IDI5LjY3ODEgOTEuNTY0IDI5LjIxODFDOTAuNDI2IDI4Ljc1OCA4OS40MjUzIDI4LjEwNzQgODguNTYyMSAyNy4yNjYyQzg3LjcxMTggMjYuNDExOSA4Ny4wMzgzIDI1LjM4MDEgODYuNTQxMiAyNC4xNzFDODYuMDU3NCAyMi45NDg1IDg1LjgxNTQgMjEuNTgxNiA4NS44MTU0IDIwLjA3VjguMzk4NDRIOTEuMTUyVjIwLjA3QzkxLjE1MiAyMC43Nzk5IDkxLjI1NjUgMjEuNDE3MiA5MS40NjU4IDIxLjk4MjVDOTEuNjg4MiAyMi41MzQ1IDkxLjk4MjUgMjMuMDAxMSA5Mi4zNDg4IDIzLjM4MjRDOTIuNzE1MSAyMy43NjM0IDkzLjE0MDEgMjQuMDUyNiA5My42MjQxIDI0LjI0OTdDOTQuMTIxIDI0LjQ0NyA5NC42NTA4IDI0LjU0NTUgOTUuMjEzMyAyNC41NDU1Qzk1Ljc2MjYgMjQuNTQ1NSA5Ni4yNzkyIDI0LjQyMDYgOTYuNzYzMiAyNC4xNzFDOTcuMjYwMyAyMy45MDgxIDk3LjY5MTkgMjMuNTY2NCA5OC4wNTgyIDIzLjE0NTZDOTguNDI0NCAyMi43MjUxIDk4LjcxMjMgMjIuMjUyIDk4LjkyMTQgMjEuNzI2MUM5OS4xMzA4IDIxLjE4NzIgOTkuMjM1NCAyMC42MzUyIDk5LjIzNTQgMjAuMDdWOC4zOTg0NEgxMDQuNTkyVjI5LjUxMzdIMTAzLjI5N0wxMDEuNTMxIDI3LjA0OTVaIiBmaWxsPSIjMEIxMDIwIi8+CjxwYXRoIGQ9Ik0xMjkuNzI0IDE4Ljc2OTJDMTI5LjcyNCAyMC40MjU0IDEyOS40NDQgMjEuOTM2OSAxMjguODgyIDIzLjMwMzlDMTI4LjMxOCAyNC42NzA4IDEyNy41NTMgMjUuODQ3MSAxMjYuNTg1IDI2LjgzMjlDMTI1LjYxOCAyNy44MDU1IDEyNC40OCAyOC41NjEyIDEyMy4xNzIgMjkuMTAwMUMxMjEuODc3IDI5LjYzOSAxMjAuNDg0IDI5LjkwODUgMTE4Ljk5MyAyOS45MDg1QzExNy41MTUgMjkuOTA4NSAxMTYuMTIyIDI5LjYzMjUgMTE0LjgxNCAyOS4wODA1QzExMy41MTkgMjguNTI4NSAxMTIuMzgxIDI3Ljc1OTUgMTExLjQgMjYuNzczNkMxMTAuNDMyIDI1Ljc4OCAxMDkuNjY3IDI0LjYxODEgMTA5LjEwNCAyMy4yNjQ0QzEwOC41NDIgMjEuODk3NSAxMDguMjYxIDIwLjM5OSAxMDguMjYxIDE4Ljc2OTJWMEgxMTMuNjM3VjkuODU3NzlDMTEzLjkyNCA5LjQ4OTc1IDExNC4yNzEgOS4xNjExNiAxMTQuNjc2IDguODcyQzExNS4wOTUgOC41ODI4NSAxMTUuNTQgOC4zNDYyNSAxMTYuMDExIDguMTYyMjVDMTE2LjQ5NSA3Ljk3ODIyIDExNi45OTIgNy44NDAyMiAxMTcuNTAyIDcuNzQ4MjFDMTE4LjAxMiA3LjY0MzA2IDExOC41MDkgNy41OTA0OSAxMTguOTkzIDcuNTkwNDlDMTIwLjQ4NCA3LjU5MDQ5IDEyMS44NzcgNy44NzMwOSAxMjMuMTcyIDguNDM4MjZDMTI0LjQ4IDguOTkwMyAxMjUuNjE4IDkuNzY1NzggMTI2LjU4NSAxMC43NjQ3QzEyNy41NTMgMTEuNzYzNiAxMjguMzE4IDEyLjk0NjUgMTI4Ljg4MiAxNC4zMTM1QzEyOS40NDQgMTUuNjY3MiAxMjkuNzI0IDE3LjE1MjYgMTI5LjcyNCAxOC43NjkyWk0xMjQuMzI5IDE4Ljc2OTJDMTI0LjMyOSAxNy45NTQ0IDEyNC4xODYgMTcuMTk4NSAxMjMuODk4IDE2LjUwMkMxMjMuNjIzIDE1Ljc5MjEgMTIzLjI0NCAxNS4xODEgMTIyLjc2IDE0LjY2ODRDMTIyLjI3NiAxNC4xNTU5IDEyMS43MDcgMTMuNzU0OSAxMjEuMDUzIDEzLjQ2NThDMTIwLjQxMiAxMy4xNzY2IDExOS43MjUgMTMuMDMyIDExOC45OTMgMTMuMDMyQzExOC4yNiAxMy4wMzIgMTE3LjU2NyAxMy4xOTYyIDExNi45MTMgMTMuNTI0OUMxMTYuMjcyIDEzLjg0MDQgMTE1LjcxIDE0LjI2NzUgMTE1LjIyNiAxNC44MDY0QzExNC43NDIgMTUuMzMyMSAxMTQuMzYzIDE1Ljk0MzMgMTE0LjA4OCAxNi42NEMxMTMuODEzIDE3LjMyMzQgMTEzLjY3NiAxOC4wMzMyIDExMy42NzYgMTguNzY5MkMxMTMuNjc2IDE5LjU4NDEgMTEzLjgxMyAyMC4zMzk5IDExNC4wODggMjEuMDM2NUMxMTQuMzYzIDIxLjczMzEgMTE0Ljc0MiAyMi4zMzc4IDExNS4yMjYgMjIuODUwNEMxMTUuNzEgMjMuMzYyOSAxMTYuMjcyIDIzLjc3MDUgMTE2LjkxMyAyNC4wNzI3QzExNy41NjcgMjQuMzYxNyAxMTguMjYgMjQuNTA2NSAxMTguOTkzIDI0LjUwNjVDMTE5LjcyNSAyNC41MDY1IDEyMC40MTIgMjQuMzYxNyAxMjEuMDUzIDI0LjA3MjdDMTIxLjcwNyAyMy43NzA1IDEyMi4yNzYgMjMuMzYyOSAxMjIuNzYgMjIuODUwNEMxMjMuMjQ0IDIyLjMzNzggMTIzLjYyMyAyMS43MzMxIDEyMy44OTggMjEuMDM2NUMxMjQuMTg2IDIwLjMzOTkgMTI0LjMyOSAxOS41ODQxIDEyNC4zMjkgMTguNzY5MloiIGZpbGw9IiMwQjEwMjAiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik01MS41MzAzIDI4Ljk3NzVDNTcuMTk2NyAyOC45Nzc1IDYxLjc5MDIgMjQuMzY2MSA2MS43OTAyIDE4LjY3ODJDNjEuNzkwMiAxMi45OTAyIDU3LjE5NjcgOC4zNzg5MSA1MS41MzAzIDguMzc4OTFDNDUuODYzOSA4LjM3ODkxIDQxLjI3MDUgMTIuOTkwMiA0MS4yNzA1IDE4LjY3ODJDNDEuMjcwNSAyNC4zNjYxIDQ1Ljg2MzkgMjguOTc3NSA1MS41MzAzIDI4Ljk3NzVaTTUxLjE0MTUgMTMuMTAwNUM1MC41MzY0IDEyLjU3MzggNDkuNjIwOCAxMi42Mzk1IDQ5LjA5NjYgMTMuMjQ3QzQ4LjU3MjEgMTMuODU0MyA0OC42Mzc1IDE0Ljc3MzUgNDkuMjQyNiAxNS4zMDAxTDUyLjk0MzMgMTguNTE5NUw0OS4xOTI4IDIyLjEwMTdDNDguNjEyNyAyMi42NTU4IDQ4LjU4OTkgMjMuNTc3MSA0OS4xNDE4IDI0LjE1OTJDNDkuNjkzOCAyNC43NDE3IDUwLjYxMTQgMjQuNzY0NSA1MS4xOTE1IDI0LjIxMDNMNTUuOTIwNSAxOS42OTMyQzU2LjYzNTYgMTkuMDEgNTYuNjA5IDE3Ljg1NjggNTUuODYyOCAxNy4yMDc1TDUxLjE0MTUgMTMuMTAwNVoiIGZpbGw9IiMwQzAxRkYiLz4KPHBhdGggZD0iTTEzOSAyNS44MzQ1QzEzOSAyNy44OTEyIDEzNy4zNjQgMjkuNTU4NSAxMzUuMzQ4IDI5LjU1ODVDMTMzLjMzMSAyOS41NTg1IDEzMS42OTUgMjcuODkxMiAxMzEuNjk1IDI1LjgzNDVDMTMxLjY5NSAyMy43Nzc3IDEzMy4zMzEgMjIuMTEwNCAxMzUuMzQ4IDIyLjExMDRDMTM3LjM2NCAyMi4xMTA0IDEzOSAyMy43Nzc3IDEzOSAyNS44MzQ1WiIgZmlsbD0iIzBCMTAyMCIvPgo8L2c+CjwvZz4KPGRlZnM+CjxjbGlwUGF0aCBpZD0iY2xpcDBfMzE2XzE2MTQ4Ij4KPHJlY3Qgd2lkdGg9IjEzOSIgaGVpZ2h0PSIzMCIgZmlsbD0id2hpdGUiLz4KPC9jbGlwUGF0aD4KPC9kZWZzPgo8L3N2Zz4K" alt="ZNOHUB" width="139" height="30"></div>
+    <h1>12 страв алгебри<br>до Святвечора</h1>
+    <p>На столі дванадцять страв, і в кожній сховане завдання з НМТ. Розв'яжи правильно, і на столі запалиться свічка. Розв'яжеш з першої спроби, отримаєш 2 бали, з другої лише 1. Встигни, поки кутя не охолола.</p>
+    <div class="candles" id="candles" aria-label="Запалені свічки"></div>
+    <div class="score" id="score"></div>
+  </div>
+</header>
+
+<style>
+.table{position:relative;z-index:1;background:var(--linen);color:var(--ink);padding:28px 0 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:16px}
+.dish{position:relative;background:#fff;border:2px solid #d6dcff;border-radius:20px;padding:16px 10px 14px;text-align:center;color:var(--ink);transition:transform .15s,border-color .15s;min-height:170px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.dish:hover{transform:translateY(-3px);border-color:var(--red);box-shadow:0 6px 16px #0c01ff22}
+.plate{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font-size:40px;background:radial-gradient(circle,#fff 0 54%,#e3e8ff 56% 62%,#fff 64% 70%,#cfd6ff 72%);box-shadow:0 4px 10px #0001}
+.dish b{font-family:Unbounded,sans-serif;font-size:15px;font-weight:600}
+.dish small{font-size:13px;color:#4a5080}
+.dish .tag{position:absolute;top:10px;right:10px;font-size:13px;font-weight:700;padding:2px 8px;border-radius:999px}
+.dish.ok{border-color:var(--ok)}.dish.ok .tag{background:var(--ok);color:#fff}
+.dish.no{border-color:#bbb;opacity:.75}.dish.no .tag{background:#888;color:#fff}
+.note{font-size:13px;color:#4a5080;margin-top:18px;text-align:center}
+</style>
+<section class="table">
+  <div class="emb"></div>
+  <div class="wrap" style="padding-top:24px">
+    <div class="grid" id="grid"></div>
+    <p class="note">Теми: степені, відсотки, рівняння, нерівності, прогресії, функції, тригонометрія, показникові й логарифмічні вирази, похідна, інтеграл, ймовірність.</p>
+  </div>
+</section>
+
+<style>
+.final{position:relative;z-index:1;background:var(--wine2);padding:36px 0 44px;text-align:center}
+.final h2{font-size:clamp(24px,4.5vw,38px);color:var(--ice)}
+.final .big{font-family:Unbounded,sans-serif;font-size:clamp(48px,12vw,96px);font-weight:800;line-height:1;margin:14px 0 6px}
+.final p{max-width:620px;margin:10px auto;color:#dfe3ff}
+.final .pred{background:#fff;color:var(--ink);border-radius:18px;padding:18px;max-width:560px;margin:18px auto;font-size:17px}
+.btn{background:#fff;color:#0c01ff;border:0;border-radius:999px;padding:12px 22px;min-height:44px;font-weight:700}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #ffffff66}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+</style>
+<section class="final" id="final" hidden>
+  <div class="wrap">
+    <h2 id="fTitle"></h2>
+    <div class="big" id="fScore"></div>
+    <p id="fText"></p>
+    <div class="pred"><strong>Різдвяне передбачення на НМТ:</strong><br><span id="fPred"></span></div>
+    <div class="row">
+      <button class="btn" id="copyBtn">Скопіювати результат</button>
+      <button class="btn ghost" id="againBtn">Накрити стіл заново</button>
+    </div>
+  </div>
+</section>
+<div class="emb" style="position:relative;z-index:1"></div>
+
+<style>
+dialog{border:0;border-radius:22px;padding:0;width:min(560px,calc(100% - 24px));max-height:calc(100% - 24px);background:var(--linen);color:var(--ink)}
+dialog::backdrop{background:#05003acc}
+.dh{background:var(--red);color:#fff;padding:18px 20px;display:flex;align-items:center;gap:14px}
+.dh .e{font-size:38px}.dh h3{font-size:20px}.dh small{display:block;opacity:.85;font-size:13px}
+.db{padding:18px 20px 22px}
+.flav{font-style:italic;color:#4a5080;margin:0 0 12px;font-size:15px}
+.q{font-size:18px;margin:0 0 16px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:12px;align-items:center;text-align:left;background:#fff;border:2px solid #d6dcff;border-radius:12px;padding:10px 14px;min-height:48px;color:var(--ink)}
+.opt:hover:not(:disabled){border-color:var(--red)}
+.opt .l{font-family:Unbounded,sans-serif;font-weight:600;color:var(--red);width:22px}
+.opt.good{border-color:var(--ok);background:#e8f5ec}.opt.badc{border-color:var(--bad);background:#fde8eb}
+.open{display:flex;gap:8px}
+.open input{flex:1;font:inherit;font-size:18px;padding:10px 14px;border:2px solid #d6dcff;border-radius:12px;min-height:48px;background:#fff;color:var(--ink)}
+.open .btn{background:var(--red);color:#fff}
+.fb{margin-top:14px;padding:12px 14px;border-radius:12px;display:none}
+.fb.show{display:block}.fb.ok{background:#e8f5ec}.fb.bad{background:#fde8eb}
+.fb strong{display:block;margin-bottom:4px}
+.sol{margin-top:10px;font-size:15px;color:#1f2550}
+.close{margin-left:auto;background:#ffffff22;color:#fff;border:0;border-radius:50%;width:44px;height:44px;font-size:22px;flex:none}
+sup,sub{font-size:.7em}
+</style>
+<dialog id="dlg" aria-labelledby="dT">
+  <div class="dh"><span class="e" id="dE"></span><div><h3 id="dT"></h3><small id="dTopic"></small></div><button class="close" id="dClose" aria-label="Закрити">×</button></div>
+  <div class="db">
+    <p class="flav" id="dFlav"></p>
+    <p class="q" id="dQ"></p>
+    <div id="dA"></div>
+    <div class="fb" id="dFb"></div>
+  </div>
+</dialog>
+
+<script>
+{
+const L=['А','Б','В','Г','Д'];
+const T=[
+{n:'Кутя',e:'🥣',t:'Степені',f:'Головна страва, тож почнемо з основ. Кутя як степені: головне не переплутати, що з чим множити.',q:'Обчисліть: 2<sup>5</sup> · 4<sup>−2</sup>',o:['½','1','2','4','8'],a:2,h:'Запиши 4 як 2² і скористайся тим, що (2²)<sup>−2</sup> = 2<sup>−4</sup>.',s:'4<sup>−2</sup> = 2<sup>−4</sup>, тому 2<sup>5</sup> · 2<sup>−4</sup> = 2<sup>1</sup> = 2.'},
+{n:'Узвар',e:'☕️',t:'Відсотки',f:'Узвар довго настоюється, а ціни на ялинки змінюються ще швидше.',q:'Ялинка коштувала 800 грн. Її ціну знизили на 15 %, а потім нову ціну підвищили на 10 %. Скільки тепер коштує ялинка?',o:['720 грн','748 грн','752 грн','760 грн','780 грн'],a:1,h:'Друга зміна рахується від нової ціни, а не від 800 грн. Тому −15 % і +10 % ≠ −5 %.',s:'800 · 0,85 = 680 грн; 680 · 1,1 = 748 грн.'},
+{n:'Вареники',e:'🥟',t:'Ірраціональні рівняння',f:'У вареники кладуть монетку на щастя. У цьому рівнянні теж є сюрприз: сторонній корінь.',q:'Розв’яжіть рівняння √(x + 7) = x + 1. У відповідь запишіть корінь (якщо коренів кілька, їхню суму).',v:2,h:'Піднеси обидві частини до квадрата і обов’язково перевір корені: права частина не може бути від’ємною.',s:'x + 7 = x² + 2x + 1 ⇒ x² + x − 6 = 0 ⇒ x = 2 або x = −3. При x = −3 права частина дорівнює −2 < 0, тому це сторонній корінь. Відповідь: 2.'},
+{n:'Голубці',e:'🫔',t:'Нерівності, метод інтервалів',f:'Голубці загортають акуратно, а нерівності розв’язують інтервалами.',q:'Знайдіть найменший цілий розв’язок нерівності (x − 3)/(x + 2) ≤ 0.',v:-1,h:'x = −2 обнуляє знаменник, тому ця точка до відповіді не входить ніколи.',s:'Нулі: x = 3 (входить), x = −2 (виколота). Розв’язок: (−2; 3]. Найменше ціле число в ньому: −1.'},
+{n:'Пампушки',e:'🥯',t:'Арифметична прогресія',f:'Олень Рудольф на святкових канікулах трохи розслабився.',q:'Першого дня Рудольф з’їв 3 пампушки, а кожного наступного дня на 4 пампушки більше, ніж попереднього. Скільки пампушок він з’їв за 10 днів?',v:210,h:'a₁ = 3, d = 4, n = 10. Формула: Sₙ = (2a₁ + d(n − 1))/2 · n.',s:'S₁₀ = (2·3 + 4·9)/2 · 10 = 42/2 · 10 = 210. Санта вже шукає Рудольфу дієтолога.'},
+{n:'Риба',e:'🐟',t:'Функції, область визначення',f:'Риба мовчить, а функція під коренем вимагає, щоб вираз був невід’ємним.',q:'Знайдіть область визначення функції y = √(4 − x²).',o:['(−∞; 2]','[−2; 2]','(−2; 2)','[0; 2]','[2; +∞)'],a:1,h:'Розв’яжи нерівність 4 − x² ≥ 0. Кінці проміжку входять, бо √0 існує.',s:'4 − x² ≥ 0 ⇒ x² ≤ 4 ⇒ −2 ≤ x ≤ 2. Відповідь: [−2; 2].'},
+{n:'Гриби',e:'🍄',t:'Тригонометрія',f:'Гриби ростуть у лісі, а косинус подвійного кута росте з формули.',q:'Відомо, що sin α = 0,6. Обчисліть cos 2α.',v:0.28,h:'cos 2α = 1 − 2sin²α. Знак cos α тут навіть не потрібен.',s:'cos 2α = 1 − 2 · 0,36 = 1 − 0,72 = 0,28.'},
+{n:'Борщ',e:'🍲',t:'Показникові рівняння',f:'Пісний борщ з вушками. Тут теж варто винести спільне за дужки, як вушка з каструлі.',q:'Розв’яжіть рівняння 2<sup>x+1</sup> + 2<sup>x</sup> = 24.',v:3,h:'2<sup>x+1</sup> = 2 · 2<sup>x</sup>. Винеси 2<sup>x</sup> за дужки.',s:'2 · 2<sup>x</sup> + 2<sup>x</sup> = 3 · 2<sup>x</sup> = 24 ⇒ 2<sup>x</sup> = 8 ⇒ x = 3.'},
+{n:'Квасоля',e:'🫘',t:'Логарифми',f:'Квасолю перебирають по одній, а логарифми спрощують однією властивістю.',q:'Обчисліть: log<sub>2</sub> 48 − log<sub>2</sub> 3',o:['1','2','4','8','16'],a:2,h:'Різниця логарифмів з однаковою основою дорівнює логарифму частки.',s:'log<sub>2</sub> 48 − log<sub>2</sub> 3 = log<sub>2</sub> (48 : 3) = log<sub>2</sub> 16 = 4.'},
+{n:'Капуста',e:'🥬',t:'Похідна',f:'Тушкована капуста змінюється з часом. Похідна якраз показує, як швидко.',q:'Дано функцію f(x) = x³ − 3x² + 5. Знайдіть f′(−1).',o:['−9','−3','1','9','14'],a:3,h:'f′(x) = 3x² − 6x. Обережно з мінусами: (−1)² = 1.',s:'f′(x) = 3x² − 6x; f′(−1) = 3 · 1 − 6 · (−1) = 3 + 6 = 9.'},
+{n:'Пиріжки',e:'🥐',t:'Інтеграл',f:'Пиріжки рахують поштучно, а площу під графіком рахують інтегралом.',q:'Обчисліть ∫<sub>0</sub><sup>2</sup> (3x² + 1) dx.',v:10,h:'Первісна: F(x) = x³ + x. Далі F(2) − F(0).',s:'F(x) = x³ + x; F(2) − F(0) = (8 + 2) − 0 = 10.'},
+{n:'Салат',e:'🥗',t:'Ймовірність',f:'Остання страва. Святий Миколай уже приніс подарунки, тож зазирнімо в його мішок.',q:'У мішку 6 мандаринок і 4 цукерки. Навмання дістають дві речі одночасно. Яка ймовірність, що обидві будуть мандаринками?',o:['1/5','1/3','9/25','2/5','3/5'],a:1,h:'Речі не повертають у мішок. Порахуй C(6,2) і C(10,2), або 6/10 · 5/9.',s:'P = C(6,2)/C(10,2) = 15/45 = 1/3. Або 6/10 · 5/9 = 30/90 = 1/3. Відповідь 9/25 була б, якби мандаринку повертали в мішок.'}
+];
+const YES=['Санта задоволено кивнув.','Свічка запалена! Бабуся пишається.','Ідеально, як кутя з маком.','Колядники аплодують.','Так тримати, НМТ уже нервує.','Дідух на покутті схвалює.'];
+const NO=['Ой, ця страва ще не доварилася.','Майже! Санта дає ще одну спробу.','Кутя трохи пересолена. Спробуй ще.','Не біда, навіть вареники іноді розлазяться.'];
+const PRED=['У 2027 році тобі трапиться логарифм, і ти його навіть не злякаєшся.','На НМТ ти побачиш знайому прогресію і впізнаєш її, як стару подругу.','Тригонометрична формула сама спливе в пам’яті в потрібну хвилину.','Ти перевіриш сторонній корінь, і саме це врятує тобі бал.','На черговому пробному тесті твій результат приємно здивує вчителя.','Цього року похідна стане твоїм другом, а не ворогом.'];
+const $=i=>document.getElementById(i);
+const rnd=a=>a[Math.floor(Math.random()*a.length)];
+let S={};
+let cur=-1;
+
+function render(){
+  $('grid').innerHTML=T.map((d,i)=>{const r=S[i];const cls=r?(r.ok?'ok':'no'):'';const tag=r?(r.ok?`+${r.p}`:'0'):'';
+    return `<button class="dish ${cls}" data-i="${i}"><span class="plate">${d.e}</span><b>${d.n}</b><small>${d.t}</small>${r?`<span class="tag">${tag}</span>`:''}</button>`}).join('');
+  $('candles').innerHTML=T.map((_,i)=>`<span class="cd ${S[i]&&S[i].ok?'on':''}"></span>`).join('');
+  const pts=Object.values(S).reduce((s,r)=>s+(r.p||0),0),done=Object.keys(S).filter(k=>k!=='_pred').length;
+  $('score').textContent=`Бали: ${pts} з 24 · страв скуштовано: ${done} з 12`;
+  if(done===12)finish(pts);else $('final').hidden=true;
+}
+
+function finish(pts){
+  const lit=Object.values(S).filter(r=>r.ok).length;
+  let t,x;
+  if(pts>=22){t='Вифлеємська зірка';x='Твоя алгебра готова до НМТ краще, ніж кутя до Святвечора. Тепер головне не розслабитися за канікули.'}
+  else if(pts>=16){t='Колядник-профі';x='Більшість страв удалася! Перечитай розв’язання там, де знадобилася друга спроба, і стіл буде бездоганним.'}
+  else if(pts>=9){t='Вареник із сюрпризом';x='База є, але деякі теми ще варто підтягнути. Повернися до страв без свічок після свят.'}
+  else{t='Різдвяний оптиміст';x='Святвечір тільки починається, і підготовка теж. Розбери розв’язання в кожній страві, а потім накрий стіл заново.'}
+  $('fTitle').textContent=t;
+  $('fScore').textContent=`${pts}/24`;
+  $('fText').textContent=`Запалено свічок: ${lit} з 12. ${x}`;
+  $('fPred').textContent=S._pred||(S._pred=rnd(PRED));
+  $('final').hidden=false;
+}
+
+function open(i){
+  cur=i;const d=T[i];
+  $('dE').textContent=d.e;$('dT').textContent=d.n;$('dTopic').textContent=d.t;$('dFlav').textContent=d.f;$('dQ').innerHTML=d.q;
+  const fb=$('dFb');fb.className='fb';fb.innerHTML='';
+  if(d.o){$('dA').innerHTML=`<div class="opts">${d.o.map((o,k)=>`<button class="opt" data-k="${k}"><span class="l">${L[k]}</span><span>${o}</span></button>`).join('')}</div>`}
+  else{$('dA').innerHTML=`<form class="open" id="of"><input id="ans" inputmode="decimal" autocomplete="off" placeholder="Твоя відповідь" aria-label="Відповідь"><button class="btn">Перевірити</button></form><p style="font-size:13px;color:#4a5080;margin:6px 0 0">Десятковий дріб можна писати з комою.</p>`}
+  const r=S[i];
+  if(r){lock(r.ok,true)}else{d._try=0}
+  $('dlg').showModal();
+  if(!d.o&&!r)setTimeout(()=>$('ans').focus(),50);
+}
+
+function lock(ok,replay){
+  const d=T[cur];
+  $('dA').querySelectorAll('button,input').forEach(e=>e.disabled=true);
+  if(d.o)$('dA').querySelector(`[data-k="${d.a}"]`).classList.add('good');
+  else{$('ans').value=String(d.v).replace('.',',')}
+  const fb=$('dFb');fb.className='fb show '+(ok?'ok':'bad');
+  fb.innerHTML=`<strong>${replay?(ok?'Цю страву ти вже скуштував(-ла) успішно.':'Цього разу не вийшло, але ось розв’язання.'):(ok?rnd(YES):'Свічка цього разу не запалилась.')}</strong><div class="sol">${d.s}</div>`;
+}
+
+function answer(ok,el){
+  const d=T[cur];
+  if(ok){S[cur]={ok:true,p:d._try===0?2:1};if(el)el.classList.add('good');lock(true);render();save();return}
+  if(el)el.classList.add('badc');
+  if(d._try===0){d._try=1;if(el)el.disabled=true;const fb=$('dFb');fb.className='fb show bad';fb.innerHTML=`<strong>${rnd(NO)}</strong><div class="sol">Підказка: ${d.h}</div>`;return}
+  S[cur]={ok:false,p:0};lock(false);render();save();
+}
+
+$('grid').addEventListener('click',e=>{const b=e.target.closest('.dish');if(b)open(+b.dataset.i)});
+$('dA').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b||b.disabled||S[cur])return;answer(+b.dataset.k===T[cur].a,b)});
+$('dA').addEventListener('submit',e=>{e.preventDefault();if(S[cur])return;const raw=$('ans').value.trim().replace(/\s/g,'').replace(',','.').replace(/[−–]/g,'-');if(!raw)return;const n=Number(raw);if(isNaN(n)){$('dFb').className='fb show bad';$('dFb').innerHTML='<strong>Введи, будь ласка, число.</strong>';return}answer(Math.abs(n-T[cur].v)<1e-9,null);if(!S[cur])$('ans').select()});
+$('dClose').addEventListener('click',()=>$('dlg').close());
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+$('dlg').addEventListener('close',()=>{if(Object.keys(S).filter(k=>k!=='_pred').length===12)$('final').scrollIntoView({behavior:'smooth'})});
+$('againBtn').addEventListener('click',()=>{S={};save();render();window.scrollTo({top:0,behavior:'smooth'})});
+$('copyBtn').addEventListener('click',async()=>{const txt=`Мій результат у грі «12 страв алгебри до Святвечора»: ${$('fScore').textContent}, ${$('fTitle').textContent}! 🕯️`;try{await navigator.clipboard.writeText(txt);$('copyBtn').textContent='Скопійовано!'}catch(_){$('copyBtn').textContent='Не вдалося скопіювати'}setTimeout(()=>$('copyBtn').textContent='Скопіювати результат',2000)});
+
+function save(){try{localStorage.setItem('alg12',JSON.stringify(S))}catch(_){}}
+function start(d){
+  S=(d&&d.S)||(()=>{try{return JSON.parse(localStorage.getItem('alg12'))||{}}catch(_){return{}}})();
+  render();
+}
+window.claude?.hot?.snapshot?.(()=>({S}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+
+const sn=$('snow');
+sn.innerHTML=Array.from({length:40},()=>{const s=2+Math.random()*5;return `<i style="left:${Math.random()*100}%;width:${s}px;height:${s}px;animation-duration:${8+Math.random()*10}s;animation-delay:-${Math.random()*18}s"></i>`}).join('');
+}
+</script>
+</body>
+</html>
